@@ -1,0 +1,15 @@
+const divX = document.createElement('div');
+const conste = document.createElement('div');
+const variableGlobale = document.createElement('div');
+const variableLocale = document.createElement('div');
+var maVariableGlobale = "Je suis une variable globale";
+const MaConstante = "Je suis une constante";
+var maVariableLocale = "Je suis une variable locale";
+divX.textContent = "exo1"; 
+document.body.appendChild(divX); 
+conste.textContent = MaConstante; 
+document.body.appendChild(conste);
+variableGlobale.textContent = maVariableGlobale; 
+document.body.appendChild(variableGlobale);
+variableLocale.textContent = maVariableLocale; 
+document.body.appendChild(variableLocale);
